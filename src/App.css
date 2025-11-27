@@ -1,0 +1,95 @@
+.app {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background: rgba(255,255,255,0.85);
+  border-radius: 3%;
+}
+.weather-card{
+  width: 60%;
+  background: #d6bcbc;
+  padding: 20px;
+  border-radius: 15px;
+  margin-top: 15px;
+  color: #000000;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.4);
+}
+.weather-card img{
+  width: 80px;
+    filter: drop-shadow(0px 4px 8px rgba(0,0,0,0.4));
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+.weather-card img:hover {
+  transform: scale(1.05);
+  filter: drop-shadow(0px 6px 12px rgba(0,0,0,0.5));
+}
+.app.clear{
+  background: linear-gradient(to top, #0093E9, #80D0C7);
+}
+/* Clouds */
+.app.clouds {
+  background: linear-gradient(to top, #757F9A, #D7DDE8);
+}
+
+/* Rain */
+.app.rain {
+  background: linear-gradient(to top, #3a6186, #89253e);
+}
+
+/* Snow */
+.app.snow {
+  background: linear-gradient(to top, #e6dada, #274046);
+}
+
+/* Thunderstorm */
+.app.thunderstorm {
+  background: linear-gradient(to top, #141E30, #243B55);
+}
+
+/* Default fallback */
+.app.default {
+  background: linear-gradient(120deg, #4158D0, #C850C0, #FFCC70);
+}
+form {
+  margin: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+input {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  width: 65%;
+  font-size: 1rem;
+}
+
+button {
+  padding: 10px 15px;
+  margin-left: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #FF6F91;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.button:hover{
+  background: #FF9671;
+}
+
+.weather-card {
+  margin-top: 20px;
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 12px;
+  display: inline-block;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.2);
+}
+
+.error {
+  color: red;
+  font-weight: bold;
+}
